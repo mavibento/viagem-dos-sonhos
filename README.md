@@ -2,7 +2,7 @@
 
 Aplicação web Full Stack de agência de viagens internacionais com Dark Mode, simulador dinâmico de pacotes e persistência de orçamentos e contatos em banco de dados MySQL.
 
-🔗 **Acesse a versão frontend online:** https://github.io
+🔗 **Acesse a versão frontend online:** https://mavibento.github.io/viagem-dos-sonhos/
 
 ## ✨ Funcionalidades
 * **Catálogo de Destinos e Promoções:** Apresentação de pacotes com modo claro e escuro (**Dark Mode**) persistente no navegador.
