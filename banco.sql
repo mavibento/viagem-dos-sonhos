@@ -1,0 +1,19 @@
+CREATE DATABASE IF NOT EXISTS viagem_sonhos_db;
+USE viagem_sonhos_db;
+
+CREATE TABLE IF NOT EXISTS orcamentos (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    destino VARCHAR(100) NOT NULL,
+    dias INT NOT NULL,
+    viajantes INT NOT NULL,
+    valor_total DECIMAL(10, 2) NOT NULL,
+    data_simulacao TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS contatos (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    mensagem TEXT NOT NULL,
+    data_envio TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viagem dos Sonhos | Agência de Turismo Internacional</title>
+    <link rel="stylesheet" href="menu.css">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <header>
+        <h1 class="logo">Viagem dos Sonhos ✈️</h1>
+        <nav class="nav">
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#destinos">Destinos</a></li>
+                <li><a href="#promocoes">Promoções</a></li>
+                <li><a href="#simulador">Simulador</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <button id="darkModeToggle" class="dark-btn" title="Alternar tema">🌙</button>
+            <button class="hamburguer" id="hamburguer" title="Abrir menu">☰</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Banner Principal -->
+        <section class="hero" id="inicio">
+            <div class="hero-content">
+                <h2>Descubra novos destinos incríveis</h2>
+                <p>Viaje pelo mundo com conforto, segurança e economia. Viva experiências inesquecíveis!</p>
+                <a href="#destinos" class="btn">Explorar agora</a>
+            </div>
+        </section>
+
+        <!-- Destinos Populares -->
+        <section class="destinos container" id="destinos">
+            <h2>Destinos Populares</h2>
+            <p class="section-sub">Roteiros selecionados para todos os estilos de viajantes</p>
+            
+            <div class="cards">
+                <article class="card">
+                    <img src="img/pexels-guiirossi-1686298.jpg" alt="Praia Paradisíaca">
+                    <div class="card-body">
+                        <span class="tag">Litoral & Relax</span>
+                        <h3>Praia dos Sonhos</h3>
+                        <p>Areia branca, mar cristalino e o pôr do sol mais bonito do mundo com resorts all-inclusive.</p>
+                        <div class="card-footer">
+                            <span class="preco">A partir de <strong>R$ 2.490</strong></span>
+                            <button class="btn btn-sm" onclick="selecionarPacote('praia')">Simular</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="img/pexels-siarhei-nester-318033361-28530171.jpg" alt="Montanhas Nevadas">
+                    <div class="card-body">
+                        <span class="tag">Ecoturismo & Aventura</span>
+                        <h3>Montanhas Encantadas</h3>
+                        <p>Um refúgio perfeito para quem ama natureza, trilhas panorâmicas e clima de serra.</p>
+                        <div class="card-footer">
+                            <span class="preco">A partir de <strong>R$ 3.190</strong></span>
+                            <button class="btn btn-sm" onclick="selecionarPacote('montanhas')">Simular</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="img/pexels-teju-215592370-37954321.jpg" alt="Cidade Histórica">
+                    <div class="card-body">
+                        <span class="tag">Cultura & Gastronomia</span>
+                        <h3>Cidade Luz</h3>
+                        <p>Cultura, museus icônicos, alta gastronomia e romance nas ruas mais charmosas do mundo.</p>
+                        <div class="card-footer">
+                            <span class="preco">A partir de <strong>R$ 4.890</strong></span>
+                            <button class="btn btn-sm" onclick="selecionarPacote('cidade')">Simular</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Promoções Relâmpago -->
+        <section class="promocoes container" id="promocoes">
+            <h2>Promoções da Semana 🔥</h2>
+            <p class="section-sub">Condições especiais por tempo limitado com aéreo + hospedagem inclusos</p>
+
+            <div class="promo-grid">
+                <div class="promo-card">
+                    <span class="badge-off">-25% OFF</span>
+                    <h3>Pacote Caribe & Praias</h3>
+                    <p>5 dias com café da manhã, passeio de barco e transfer aeroporto-hotel.</p>
+                    <p class="preco-antigo">De R$ 3.320</p>
+                    <p class="preco-novo">Por R$ 2.490 / pessoa</p>
+                    <button class="btn" onclick="selecionarPacote('praia')">Aproveitar Oferta</button>
+                </div>
+
+                <div class="promo-card">
+                    <span class="badge-off">-20% OFF</span>
+                    <h3>Roteiro Cultural Europa</h3>
+                    <p>7 dias com city tour guiado, seguro viagem internacional e hotel central.</p>
+                    <p class="preco-antigo">De R$ 6.100</p>
+                    <p class="preco-novo">Por R$ 4.890 / pessoa</p>
+                    <button class="btn" onclick="selecionarPacote('cidade')">Aproveitar Oferta</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Simulador Interativo de Orçamento -->
+        <section class="simulador container" id="simulador">
+            <h2>Simulador Rápido de Viagem 🧮</h2>
+            <p class="section-sub">Calcule na hora o investimento estimado para o seu grupo</p>
+
+            <div class="simulador-box">
+                <div class="form-group">
+                    <label for="destinoSelect">Destino:</label>
+                    <select id="destinoSelect">
+                        <option value="500">Praia dos Sonhos (R$ 500 / diária por pessoa)</option>
+                        <option value="640">Montanhas Encantadas (R$ 640 / diária por pessoa)</option>
+                        <option value="980">Cidade Luz (R$ 980 / diária por pessoa)</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="diasInput">Número de Dias:</label>
+                        <input type="number" id="diasInput" min="1" max="30" value="5">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pessoasInput">Viajantes:</label>
+                        <input type="number" id="pessoasInput" min="1" max="15" value="2">
+                    </div>
+                </div>
+
+                <button type="button" class="btn" id="btnCalcular">Calcular Orçamento</button>
+
+                <div class="resultado-box" id="resultadoOrcamento">
+                    Total estimado: <strong>R$ 5.000,00</strong> (5 dias para 2 viajantes)
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Contato -->
+        <section class="contato container" id="contato">
+            <h2>Fale com um Consultor 📩</h2>
+            <p class="section-sub">Tire suas dúvidas ou finalize a reserva do seu pacote</p>
+
+            <form class="contato-form" id="formContato">
+                <input type="text" placeholder="Seu nome completo" required>
+                <input type="email" placeholder="Seu melhor e-mail" required>
+                <textarea rows="4" placeholder="Qual destino e data você tem em mente?" required></textarea>
+                <button type="submit" class="btn">Solicitar Atendimento</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Viagem dos Sonhos - Todos os direitos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
